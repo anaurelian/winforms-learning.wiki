@@ -4,7 +4,7 @@ Official docs:
 https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.screen
 
 Source code:  
-https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.screen
+https://github.com/dotnet/winforms/blob/master/src/System.Windows.Forms/src/System/Windows/Forms/Screen.cs
 
 
 ### SystemInformation.VirtualScreen
