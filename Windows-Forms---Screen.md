@@ -1,9 +1,9 @@
 ### Screen Class
 
-Official docs:
+Official docs:  
 https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.screen
 
-Source code:
+Source code:  
 https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.screen
 
 
